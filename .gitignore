@@ -61,3 +61,7 @@ requirements_clean.txt
 models/
 data/embeddings/
 model/
+
+# Week 12
+data/processed_v2/
+data/processed_v2_800/
