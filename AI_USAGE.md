@@ -97,7 +97,7 @@
 
 ## Week 12：切塊策略與向量索引 (Chunking Strategies & Vector Index)
 
-- **我請 AI 幫忙做什麼**：協助分析四種切塊策略（A/B/C/D）在 24 題問答集上的檢索評估指標（hit@k 與前 k 名總字數），並完成課後三題反思總結。
+- **我請 AI 幫忙做什麼**：協助分析四種切塊策略（A/B/C/D）在 24 題問答集上的檢索評估指標（hit@k 與前 k 名總字數）、完成課後三題反思總結，並排除選做題執行時發生的 `NameError: name 'rechunk_v2' is not defined`（Jupyter Cell 執行順序與環境變數未載入問題），完成 MAX_CHARS=800 切塊與評估比較。
 - **我寫的關鍵提示詞** (只貼你自己寫的部分)：
   ```text
   請你根據我的作業 12_vector_indexing.ipynb，以及讀取我的圖片，幫我完成作業的反思（請直接在這一格中作答，每題 2–3 句）
