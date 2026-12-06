@@ -106,6 +106,19 @@
 - **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：對照 Notebook 中四種策略的評估表格數據（策略 D 的 hit@5 達 0.88 最高、前 5 名最大字數僅 1,832 字，相較策略 A 的 20,025 字大幅精簡），確認論述數字與事實相符，且自己出的 2 道自訂題也確實被正確檢索計算出排名。
 - **下次我會怎麼做**：在自出題目選定答案片段（evidence）時，會先直接在 JSON 或切割後的 chunk 文本中複製完全相符的文字串，避免手打導致 assert find_chunks 失敗。
 
+---
+
+## Week 13：API key 設定與檢查（停課週作業）
+
+- **我請 AI 幫忙做什麼**：協助解決 Git Bash 下 `pip` 權限問題（改以 `python -m pip install openai python-dotenv` 安裝），並請 AI 檢查與診斷 `notebooks/13_api_check.ipynb` 全部程式碼與執行輸出是否有誤、確認 `.env` 安全未被 Git 追蹤，以及修正 `git add` 路徑錯誤並協助上傳至 GitHub。
+- **我寫的關鍵提示詞** (只貼你自己寫的部分)：
+  ```text
+  請你讀取13_api_check.ipynb裡的所有程式碼，我已經把功課做完了，請你根據底下的繳交（12/6 23:59 前）幫我把程式碼都確認一遍有沒有錯，然後到AI_USAGE.md 新增 Week 13 段落寫我讓你幫我診斷程式結果有沒有錯誤，然後幫我把作業上傳到 GitHub，請注意千萬不要上傳我的API KEY
+  ```
+- **AI 的答案第一次就能用嗎？** [✓] 能　[ ] 不能，我改了 ___
+- **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：在 Notebook 中確認所有 `assert` 斷言皆通過且四個檢查點均出現 `✅`，已成功產出 `week13_api_check.json`，並透過 `git status` 與 `git check-ignore` 驗證 `.env` 確實被 `.gitignore` 忽略且未列入提交清單。
+- **下次我會怎麼做**：執行講義提供的 `git add` 指令前會先核對自己專案的實際檔案路徑（`notebooks/13_api_check.ipynb`），並在 commit 前確認已存檔及檢查 `git status` 確保不含 `.env` 等機密檔案。
+
 
 ---
 
