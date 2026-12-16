@@ -119,6 +119,19 @@
 - **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：在 Notebook 中確認所有 `assert` 斷言皆通過且四個檢查點均出現 `✅`，已成功產出 `week13_api_check.json`，並透過 `git status` 與 `git check-ignore` 驗證 `.env` 確實被 `.gitignore` 忽略且未列入提交清單。
 - **下次我會怎麼做**：執行講義提供的 `git add` 指令前會先核對自己專案的實際檔案路徑（`notebooks/13_api_check.ipynb`），並在 commit 前確認已存檔及檢查 `git status` 確保不含 `.env` 等機密檔案。
 
+---
+
+## Week 14：檢索增強生成（RAG Pipeline）
+
+- **我請 AI 幫忙做什麼**：協助診斷 Jupyter Kernel 匯入 `pandas` 時的 `AttributeError` / `numpy._core.multiarray` 錯誤（確認為重啟 Kernel 可解決的模組半初始化狀態）、確認 `retrieve`（TODO 1）與 `rag`（TODO 3）程式寫法、協助從 `data/processed_v2/` 挑選並驗證 3 題自訂測試題（TODO 4）與查證紀錄（`my_verdicts`）、整理課後 3 題反思，並協助檢查清單與上傳至 GitHub。
+- **我寫的關鍵提示詞** (只貼你自己寫的部分)：
+  ```text
+  幫我確認一下 retrieve 與 rag 這兩格應該要填甚麼，以及 TODO 4 填入 3 個問題、my_verdicts 親自查證與反思作答，最後根據下課前檢查清單檢查並幫我上傳到 GitHub
+  ```
+- **AI 的答案第一次就能用嗎？** [✓] 能　[ ] 不能，我改了 ___
+- **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：在 Notebook 中逐格執行並通過所有 `assert` 斷言（出現 `✅ 1-B 檢索完成`、`✅ 1-B 組合提示完成`、`✅ 2-B 完成`、`✅ 3-C 完成`），打開 `data/processed_v2/` 對應的《學生機車管理辦法》第 4 條與《學生獎懲規定》第 4 條核對模型回答與引用條號完全一致，確認已產生 `week14_rag_results.json`，並以 `git status` 與 `git check-ignore` 確認 `.env` 未被追蹤。
+- **下次我會怎麼做**：遇到套件匯入卡住時會先重新啟動 Jupyter Kernel 再耐心等待冷啟動載入完成，出題時也會先實測向量檢索是否命中前 5 名並親自打開原文確認細節。
+
 
 ---
 
