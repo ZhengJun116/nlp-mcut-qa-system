@@ -68,4 +68,22 @@
 - [x] **生成 G**：Groq openai/gpt-oss-120b，引用條號、找不到就說找不到
 - [x] **11 題測試**：答對 6 / 8，校規沒有時說找不到 3 / 3
 - [x] **自己出 3 題並親自查證**
-- [ ] （自學，12/27 前）Streamlit 網頁介面 app/app.py
+- [x] （自學，12/27 前）Streamlit 網頁介面 `app/app.py`（已加入姓名學號、3 個範例問題按鈕、Top-K 調整滑桿與對話紀錄，並附截圖 `app/screenshot.png`）
+
+#### Streamlit 網頁介面執行方式
+1. 確認已完成第 12 週切塊資料（`data/processed_v2/`）、向量索引與根目錄 `.env`（含 `GROQ_API_KEY`）。
+2. 啟用虛擬環境並安裝依賴（已列於 `requirements.txt`）：
+   ```bash
+   source .venv/Scripts/activate
+   python -m pip install -r requirements.txt
+   ```
+3. 於專案根目錄啟動網頁介面：
+   ```bash
+   python -m streamlit run app/app.py
+   ```
+   （若環境允許直接執行執行檔，亦可使用 `streamlit run app/app.py`）
+
+### Week 15: 期末技術挑戰報告 (Final Report)
+- [x] 產生個人化題目與驗證碼（`notebooks/15_final_questions.ipynb`、`week15_final_questions.json`）
+- [x] 完成期末技術挑戰報告（`FINAL_REPORT.md`，含 A/D 切塊比較、雙題實測與 `find()` 查證、重複提問與 `k=8` 實驗、提示詞注入測試）
+- [x] 更新 AI 協作紀錄（`AI_USAGE.md` Week 15）
